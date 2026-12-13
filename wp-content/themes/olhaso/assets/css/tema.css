@@ -2122,7 +2122,459 @@ button {
 	}
 }
 
-/* 12. Texto (páginas avulsas, até os modelos próprios das etapas 1.6 e 1.7) */
+/* 11b. Listas, agenda, vídeos, busca, 404 e formulários (etapa 1.7) */
+.os-lista {
+	padding-bottom: 56px;
+}
+
+.os-lista:focus {
+	outline: none;
+}
+
+.os-lista__topo {
+	padding-top: 24px;
+	margin-bottom: 8px;
+}
+
+.os-lista__topo .os-titulo-secao {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 4px 14px;
+}
+
+.os-lista__topo .os-descricao-lista {
+	max-width: 760px;
+	font-size: 17px;
+	line-height: 1.5;
+}
+
+.os-lista__autor {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.os-lista__autor img {
+	border-radius: 50%;
+}
+
+.os-lista__principal {
+	min-width: 0;
+}
+
+.os-lista__destaque {
+	padding-bottom: 32px;
+	margin-bottom: 32px;
+	border-bottom: 1px solid var(--os-borda);
+}
+
+.os-lista__destaque .os-card__foto {
+	aspect-ratio: 16 / 9;
+}
+
+.os-lista__destaque .os-card__titulo {
+	font-family: var(--os-fonte-titulo);
+	font-size: clamp(24px, 3vw, 34px);
+	font-weight: 700;
+	line-height: 1.15;
+}
+
+.os-lista__destaque .os-card__linha-fina {
+	margin-top: 10px;
+	font-size: 17px;
+	line-height: 1.5;
+	color: var(--os-texto-secundario);
+}
+
+.os-lista__grade {
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+/* Atalhos em pílula: subeditorias e filtros da agenda. */
+.os-atalhos {
+	margin-top: 20px;
+}
+
+.os-atalhos ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.os-atalhos a {
+	display: inline-flex;
+	align-items: center;
+	min-height: var(--os-toque);
+	padding: 0 18px;
+	border: 1px solid var(--os-borda);
+	border-radius: 999px;
+	background: var(--os-branco);
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.os-atalhos a:hover {
+	text-decoration: none;
+	border-color: var(--os-preto);
+}
+
+.os-atalhos a[aria-current="page"] {
+	background: var(--os-cor, var(--os-preto));
+	border-color: var(--os-cor, var(--os-preto));
+	color: var(--os-branco);
+}
+
+.os-atalhos--grandes a {
+	font-size: 16px;
+	color: var(--os-cor, var(--os-preto));
+}
+
+.os-filtros {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin-top: 12px;
+}
+
+.os-filtros .os-atalhos {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-top: 8px;
+}
+
+.os-filtros__rotulo {
+	flex: none;
+	width: 64px;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--os-texto-secundario);
+}
+
+/* Agenda */
+.os-agenda-pagina .os-container > .os-agenda-dia:first-child {
+	margin-top: 24px;
+}
+
+.os-agenda-dia {
+	margin-top: 36px;
+}
+
+.os-agenda-dia__titulo {
+	margin-bottom: 14px;
+	padding-bottom: 8px;
+	border-bottom: 3px solid var(--os-amarelo);
+	font-size: 20px;
+}
+
+.os-evento__preco {
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.os-evento .os-selo-patrocinado {
+	align-self: flex-start;
+	margin-top: 4px;
+}
+
+.os-vazio-bloco {
+	margin-top: 24px;
+	padding: 32px;
+	border-radius: var(--os-raio);
+	background: var(--os-cinza);
+	text-align: center;
+}
+
+.os-vazio-bloco .os-vazio {
+	margin: 0 0 16px;
+}
+
+.os-botao-contorno {
+	display: inline-flex;
+	align-items: center;
+	min-height: var(--os-toque);
+	padding: 0 22px;
+	border: 2px solid var(--os-preto);
+	border-radius: 999px;
+	font-weight: 700;
+}
+
+.os-botao-contorno:hover {
+	text-decoration: none;
+	background: var(--os-preto);
+	color: var(--os-amarelo);
+}
+
+/* Vídeos */
+.os-videos-pagina__topo {
+	padding: 24px 0 36px;
+}
+
+.os-videos-pagina__topo .os-trilha ol,
+.os-videos-pagina__topo .os-trilha li + li::before {
+	color: #BDBDBD;
+}
+
+.os-videos-pagina__topo .os-trilha a {
+	color: var(--os-branco);
+}
+
+.os-videos-pagina__corpo {
+	padding-top: 36px;
+}
+
+/* Busca */
+.os-busca-pagina__form {
+	margin-top: 20px;
+}
+
+.os-busca-pagina__form .os-form-busca {
+	margin-inline: 0;
+}
+
+.os-lista-resultados {
+	display: flex;
+	flex-direction: column;
+	gap: 0;
+}
+
+.os-lista-resultados .os-card {
+	padding: 20px 0;
+	border-bottom: 1px solid var(--os-borda);
+}
+
+.os-lista-resultados .os-card:first-child {
+	padding-top: 0;
+}
+
+.os-lista-resultados .os-card__titulo {
+	font-size: 19px;
+}
+
+.os-sugestoes {
+	margin-top: 36px;
+}
+
+.os-sugestoes .os-trio__titulo {
+	margin-bottom: 18px;
+}
+
+/* 404 */
+.os-404__topo {
+	max-width: 760px;
+	padding-top: 32px;
+	margin-bottom: 8px;
+}
+
+.os-404__codigo {
+	margin: 0;
+	font-family: var(--os-fonte-titulo);
+	font-size: clamp(72px, 14vw, 140px);
+	font-weight: 700;
+	line-height: 1;
+	color: var(--os-preto);
+	text-shadow: 6px 6px 0 var(--os-amarelo);
+}
+
+.os-404 .os-titulo-secao {
+	font-size: clamp(26px, 4vw, 38px);
+	margin-top: 12px;
+}
+
+.os-404__voltar {
+	margin-top: 40px;
+}
+
+/* Páginas institucionais */
+.os-pagina .os-trilha ol {
+	margin-bottom: 8px;
+}
+
+.os-pagina__atualizada {
+	margin: 0 0 24px;
+	font-size: 14px;
+	color: var(--os-texto-secundario);
+}
+
+.os-aviso-provisorio {
+	padding: 12px 16px;
+	border-left: 4px solid var(--os-amarelo);
+	border-radius: 0 var(--os-raio-pequeno) var(--os-raio-pequeno) 0;
+	background: var(--os-cinza);
+	font-size: 15px;
+}
+
+/* Formulários (Contato e Anuncie conosco, shortcode [os_formulario]) */
+.os-form {
+	margin-top: 32px;
+	padding: 28px;
+	border: 1px solid var(--os-borda);
+	border-radius: var(--os-raio);
+	box-shadow: var(--os-sombra);
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+.os-form__titulo {
+	margin: 0 0 20px !important;
+	font-size: 24px;
+}
+
+.os-form__campo {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin-bottom: 18px;
+}
+
+.os-form__campo label {
+	font-weight: 600;
+}
+
+.os-form input[type="text"],
+.os-form input[type="email"],
+.os-form input[type="tel"],
+.os-form select,
+.os-form textarea {
+	width: 100%;
+	min-height: var(--os-toque);
+	padding: 10px 14px;
+	border: 1px solid #8A8A8A;
+	border-radius: var(--os-raio-pequeno);
+	background: var(--os-branco);
+	font: inherit;
+	color: var(--os-preto);
+}
+
+.os-form textarea {
+	resize: vertical;
+}
+
+.os-form input:focus,
+.os-form select:focus,
+.os-form textarea:focus {
+	outline: 3px solid var(--os-amarelo);
+	outline-offset: 1px;
+	border-color: var(--os-preto);
+}
+
+.os-form__obrigatorio {
+	color: #B3261E;
+}
+
+.os-form__campo--marcar {
+	flex-direction: row;
+	align-items: flex-start;
+	gap: 10px;
+}
+
+.os-form__campo--marcar input {
+	flex: none;
+	width: 22px;
+	height: 22px;
+	margin: 2px 0 0;
+	accent-color: var(--os-preto);
+}
+
+.os-form__campo--marcar label {
+	font-weight: 400;
+	font-size: 15px;
+}
+
+.os-form__nota {
+	margin: 0 0 16px;
+	font-size: 14px;
+	color: var(--os-texto-secundario);
+}
+
+.os-form__botao {
+	display: inline-flex;
+	align-items: center;
+	min-height: var(--os-toque);
+	padding: 0 26px;
+	border: 0;
+	border-radius: 999px;
+	background: var(--os-preto);
+	color: var(--os-amarelo);
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.os-form__botao:hover {
+	background: #333333;
+}
+
+.os-form__aviso {
+	margin: 0 0 20px !important;
+	padding: 12px 16px;
+	border-radius: var(--os-raio-pequeno);
+	font-weight: 600;
+}
+
+.os-form__aviso--ok {
+	background: #E3F4E8;
+	color: #145A2C;
+}
+
+.os-form__aviso--erro {
+	background: #FBE5E3;
+	color: #8C1D17;
+}
+
+/* Armadilha para robôs: fora da tela. */
+.os-form__armadilha {
+	position: absolute;
+	left: -9999px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+@media (max-width: 700px) {
+	.os-lista__topo {
+		padding-top: 16px;
+	}
+
+	.os-lista__autor {
+		align-items: flex-start;
+	}
+
+	.os-filtros .os-atalhos {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 6px;
+	}
+
+	/* Pílulas roláveis na horizontal no celular. */
+	.os-atalhos ul {
+		flex-wrap: nowrap;
+		overflow-x: auto;
+		max-width: calc(100vw - 2 * var(--os-margem));
+		padding-bottom: 4px;
+		scrollbar-width: none;
+	}
+
+	.os-atalhos--grandes ul {
+		flex-wrap: wrap;
+	}
+
+	.os-atalhos a {
+		white-space: nowrap;
+	}
+
+	.os-form {
+		padding: 20px 16px;
+	}
+}
+
+/* 12. Texto (páginas avulsas) */
 .os-texto {
 	max-width: 760px;
 	margin-inline: auto;
